@@ -134,3 +134,11 @@ son.display()
 p1.display()
 
 
+#6
+class dad:
+    def __init__(self,name):
+        self.name=name
+class son(dad):
+    def __init__(self,name):
+        super().__init__(name)
+        
